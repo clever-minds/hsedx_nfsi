@@ -1,0 +1,3 @@
+installer/database.sql
+*.sql
+.env
